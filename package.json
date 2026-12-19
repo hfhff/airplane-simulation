@@ -1,0 +1,6 @@
+{
+  "name":"airplane-simulation",
+  "private":true,
+  "scripts":{"build":"node build.cjs"},
+  "devDependencies":{"three":"0.160.0","esbuild":"0.28.2"}
+}
